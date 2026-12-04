@@ -3,6 +3,8 @@
 **Zscan** is a Python-based web security scanner designed to identify potential security issues and collect useful information about a target web application.
 
 It combines multiple security inspection modules into a single scanning workflow and generates structured reports with severity and confidence levels.
+<img width="817" height="389" alt="image" src="https://github.com/user-attachments/assets/ca7ceddf-951b-4ed2-8303-b85948ac67c2" />
+
 
 ## 💉Features
 
